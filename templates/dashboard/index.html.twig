@@ -1,0 +1,7 @@
+<h1>Dashboard</h1>
+
+{% if isAdmin %}
+    <p>You are logged in as <strong>Admin</strong>. You have full access.</p>
+{% elseif isUser %}
+    <p>You are logged in as a Regular <strong>User</strong>. Limited access granted.</p>
+{% endif %}
